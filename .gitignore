@@ -1,0 +1,32 @@
+# Python
+_pycache_/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Django
+*.log
+db.sqlite3
+media/
+
+# migrations
+*/migrations/
+!*/migrations/_init_.py
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+
+# Zip / rar
+*.rar
+*.zip
